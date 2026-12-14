@@ -1,0 +1,3 @@
+Escrevendo dados em Python num novo arquivo.
+escrevendo
+novotexto
